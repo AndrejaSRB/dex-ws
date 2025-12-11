@@ -1,7 +1,7 @@
 {
-  "name": "@dex-ws/core",
-  "version": "1.0.0",
-  "description": "Production-ready WebSocket client for DEX connections",
+  "name": "@hypersignals/dex-ws",
+  "version": "1.0.2",
+  "description": "A robust WebSocket client for DEX trading applications",
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",

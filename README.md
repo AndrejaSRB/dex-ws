@@ -1,17 +1,17 @@
-# @dex-ws/core
+# @hypersignals/dex-ws
 
-Production-ready WebSocket client for DEX connections with automatic reconnection, heartbeat, visibility handling, and message buffering.
+A robust WebSocket client for DEX trading applications.
 
 ## Installation
 
 ```bash
-npm install @dex-ws/core
+npm install @hypersignals/dex-ws
 ```
 
 ## Quick Start
 
 ```typescript
-import DexWS from '@dex-ws/core';
+import DexWS from '@hypersignals/dex-ws';
 
 const ws = new DexWS('wss://api.hyperliquid.xyz/ws');
 
